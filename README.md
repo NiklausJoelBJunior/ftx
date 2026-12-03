@@ -61,10 +61,10 @@ Neon hosts PostgreSQL only; it cannot run the Express app process.
    - `PORT` = `4000` or the host-provided port
    - optional `NEWS_API_KEY` and `MARKET_API_KEY`
 4. Run `npm install` and `npm start` on the server host. The server creates missing database tables on startup; run `npm run seed` once to populate the demo account and sample data.
-5. Set the GitHub Actions `FTX_API_URL` secret to `<HTTPS_SERVER_URL>/api`.
+5. Set the GitHub Actions `FTX_API_URL` secret to the public API URL, for example `<HTTPS_SERVER_URL>/api`. It must use HTTPS and a publicly reachable host; do not use a localhost or LAN address, which cannot be reached over mobile data.
 
 GitHub Actions APK automation:
 
-1. In the repository Settings, create the `FTX_API_URL` repository secret.
+1. In the repository Settings, create the `FTX_API_URL` repository secret with the public HTTPS API URL (not a localhost or LAN address).
 2. Run **Build and release FTX Android app** from the Actions tab, or publish a GitHub Release.
 3. GitHub Actions runs the native Gradle build, uploads `FTX.apk` to the release, and the Pages workflow publishes it at `app/FTX.apk`.
