@@ -31,6 +31,16 @@ npm install
 FTX_API_URL=http://<COMPUTER_LAN_IP>:4000/api npm run android
 ```
 
+## Test the app in a browser
+
+```bash
+cd mobile
+npm install
+npm run web
+```
+
+Open the URL printed by Expo (usually `http://localhost:8081`). The browser app uses the deployed API by default. To use a local API, set `FTX_API_URL` to a URL reachable from your computer, such as `http://localhost:4000/api`, before starting Expo.
+
 For native Android development on a physical phone:
 
 1. Install Android Studio, the Android SDK, and platform tools.
